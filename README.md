@@ -11,3 +11,6 @@ This repository contains the infrastructure code and scripts to deploy a Flask w
 2. Run `sudo bash scripts/setup.sh`
 3. Copy your app code to `/opt/devops-app/app/`
 4. Start service: `sudo systemctl start devops-app`
+
+## Installation Guide
+Run setup.sh to install dependencies.
