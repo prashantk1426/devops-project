@@ -1,5 +1,5 @@
 # DevOps Project Deployment
-This repository contains the infrastructure code and scripts to deploy a Flask web app securely on Ubuntu.
+Flask app deployment with automated server setup.
 
 ## Architecture
 - **Web Server:** Nginx (Reverse Proxy)
