@@ -1,0 +1,15 @@
+[Unit]
+Description=DevOps Project Flask App
+After=network.target
+
+[Service]
+User=webapp
+Group=webapp
+WorkingDirectory=/opt/devops-app
+EnvironmentFile=/opt/devops-app/configs/.env
+ExecStart=/opt/devops-app/venv/bin/python app/app.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
