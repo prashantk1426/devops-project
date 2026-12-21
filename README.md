@@ -14,3 +14,5 @@ This repository contains the infrastructure code and scripts to deploy a Flask w
 
 ## Installation Guide
 Run setup.sh to install dependencies.
+## Troubleshooting
+Run: systemctl status devops-app
